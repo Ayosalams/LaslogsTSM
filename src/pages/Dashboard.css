@@ -1,0 +1,25 @@
+.dashboard-header { margin-bottom: var(--space-xl); }
+.dashboard-header h1 { font-size: 1.75rem; font-weight: 700; margin-bottom: var(--space-xs); }
+.dashboard-header p { color: var(--color-text-muted); }
+.metrics-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: var(--space-lg); margin-bottom: var(--space-xl); }
+.metric-card { display: flex; align-items: center; gap: var(--space-md); padding: var(--space-lg); }
+.icon-wrapper { width: 48px; height: 48px; border-radius: 12px; display: flex; align-items: center; justify-content: center; }
+.icon-wrapper.blue { background-color: rgba(41,128,185,0.1); color: #2980b9; }
+.icon-wrapper.green { background-color: rgba(39,174,96,0.1); color: #27ae60; }
+.icon-wrapper.orange { background-color: rgba(243,156,18,0.1); color: #f39c12; }
+.icon-wrapper.purple { background-color: rgba(155,89,182,0.1); color: #9b59b6; }
+.metric-info { flex: 1; }
+.metric-info h3 { font-size: 0.875rem; color: var(--color-text-muted); font-weight: 500; margin-bottom: 4px; }
+.metric-value-row { display: flex; align-items: baseline; justify-content: space-between; }
+.metric-value-row .value { font-size: 1.5rem; font-weight: 700; }
+.trend { display: flex; align-items: center; gap: 2px; font-size: 0.75rem; font-weight: 600; }
+.trend.positive { color: var(--color-accent); }
+.trend.negative { color: #e74c3c; }
+.card-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: var(--space-lg); }
+.card-header h2 { font-size: 1.125rem; font-weight: 600; }
+.data-table { width: 100%; border-collapse: collapse; }
+.data-table th, .data-table td { padding: var(--space-sm) var(--space-md); text-align: left; border-bottom: 1px solid var(--color-border); }
+.data-table th { background-color: var(--color-bg); font-weight: 600; font-size: 0.875rem; color: var(--color-text-muted); }
+.data-table td { font-size: 0.9rem; }
+.data-table tbody tr:last-child td { border-bottom: none; }
+.data-table tbody tr:hover { background-color: rgba(0,0,0,0.02); }
